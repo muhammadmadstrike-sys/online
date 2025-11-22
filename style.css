@@ -1,0 +1,66 @@
+/* Reset sederhana */
+body {
+  font-family: Arial, sans-serif;
+  margin: 20px;
+  color: #0c223f;
+}
+
+/* Box seragam */
+.box {
+  background: #aeaabe;
+  border: 1px solid #c5c8cf;
+  border-radius: 12px;
+  padding: 15px;
+  margin-bottom: 15px;
+  box-shadow: 0 2px 4px rgba(13, 69, 114, 0.05);
+}
+
+/* Title dengan border kiri */
+.section-title {
+  padding-left: 10px;
+  border-left: 4px solid #22c55e;
+  margin-bottom: 10px;
+}
+
+/* Foto persegi membulat */
+.photo {
+  border-radius: 14px;
+  display: block;
+  margin: 10px auto;
+}
+
+/* Avatar bulat */
+.avatar {
+  width: 220px; 
+  height: 220px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 3px solid #e5e7eb;
+  display: block;
+  margin: 10px auto;
+}
+
+/* Link dengan hover */
+a {
+  color: #0a0505;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+a:hover {
+  color: #ffffff;
+  transition: 0.3s;
+  animation: ease-in-out;
+  font-size: 18px;
+}
+
+#Pengantar {
+  background-color: #aeaabe;
+   border: 1px solid #c5c8cf;
+  border-radius: 12px;
+  padding: 15px;
+  margin-bottom: 15px;
+  box-shadow: 0 2px 6px #0c223f;
+
+}
+
